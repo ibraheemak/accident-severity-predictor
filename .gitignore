@@ -8,7 +8,7 @@ data/splits/normalized/test_norm.csv
 .claude/
 .Renviron
 .venv/
-models/
+#models/
 # 2026-07-17: dataset-config experiments (see CLAUDE.md's "dataset-difficulty
 # history" note). Each superseded config's full data/models is kept on disk
 # under one of these archive_* directories (not committed -- several GB

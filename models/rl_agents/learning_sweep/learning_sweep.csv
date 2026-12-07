@@ -1,0 +1,2 @@
+conf_bins,n_train,epsilon,accuracy,mean_bundles,mean_seconds,distinct_sets,varying_masks,states
+3,8000,0.15,0.7045,8.07,5.33,21,158,3072

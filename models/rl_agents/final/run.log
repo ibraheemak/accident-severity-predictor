@@ -1,0 +1,33 @@
+Loading data...
+
+3 configurations x 3 seeds x 12000 episodes (lambda=0.01)
+
+  tuned      lr=0.0094 eps=0.185 bins=5 sw=0.444
+  default    lr=0.1000 eps=0.150 bins=3 sw=0.050
+  mask-only  lr=0.0094 eps=0.185 bins=1 sw=0.444
+
+tuned     :   0%|          | 0/3 [00:00<?, ?it/s]    tuned      seed 42  acc 0.7276  F1 0.7250  4.66s  sets 10
+tuned     :  33%|███▎      | 1/3 [03:37<07:15, 217.97s/it]    tuned      seed 43  acc 0.7144  F1 0.7106  5.17s  sets 15
+tuned     :  67%|██████▋   | 2/3 [07:25<03:43, 223.34s/it]    tuned      seed 44  acc 0.7104  F1 0.7051  4.66s  sets 13
+tuned     : 100%|██████████| 3/3 [10:52<00:00, 216.28s/it]                                                          default   :   0%|          | 0/3 [00:00<?, ?it/s]    default    seed 42  acc 0.7392  F1 0.7365  4.94s  sets 9
+default   :  33%|███▎      | 1/3 [03:51<07:42, 231.50s/it]    default    seed 43  acc 0.7040  F1 0.6998  5.85s  sets 11
+default   :  67%|██████▋   | 2/3 [07:56<03:59, 239.37s/it]    default    seed 44  acc 0.7236  F1 0.7196  5.82s  sets 11
+default   : 100%|██████████| 3/3 [11:54<00:00, 238.94s/it]                                                          mask-only :   0%|          | 0/3 [00:00<?, ?it/s]    mask-only  seed 42  acc 0.7116  F1 0.7079  6.25s  sets 1
+mask-only :  33%|███▎      | 1/3 [04:20<08:40, 260.44s/it]    mask-only  seed 43  acc 0.7160  F1 0.7118  6.26s  sets 1
+mask-only :  67%|██████▋   | 2/3 [08:41<04:20, 260.88s/it]    mask-only  seed 44  acc 0.7188  F1 0.7143  6.26s  sets 1
+mask-only : 100%|██████████| 3/3 [12:49<00:00, 255.02s/it]                                                          
+================================================================================================
+FINAL MODELS  (3 seeds x 12000 episodes, lambda=0.01)
+================================================================================================
+   config        accuracy        macro_f1 bundles seconds distinct_sets
+    tuned 0.7175 ± 0.0090 0.7136 ± 0.0103    7.53    4.83          12.7
+  default 0.7223 ± 0.0176 0.7186 ± 0.0184    8.85    5.54          10.3
+mask-only 0.7155 ± 0.0036 0.7113 ± 0.0033    9.67    6.26           1.0
+
+tuned - default = -0.0048   (pooled seed std 0.0198)
+  -> INSIDE NOISE: tuning did not measurably help. Report the agent as insensitive to these hyperparameters.
+
+tuned - mask-only = +0.0020   (pooled seed std 0.0097)
+  -> INSIDE NOISE: cannot claim adaptivity helps from this run.
+
+Saved to models/rl_agents/final/  (best single run: default, acc 0.7392)

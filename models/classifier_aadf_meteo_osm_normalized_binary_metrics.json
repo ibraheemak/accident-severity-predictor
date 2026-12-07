@@ -1,0 +1,210 @@
+{
+  "action_space": "sources",
+  "subset": [
+    "aadf",
+    "osm",
+    "meteo"
+  ],
+  "data_variant": "normalized",
+  "eval_variant": "normalized",
+  "binary": true,
+  "train_frac": 1.0,
+  "n_train_rows": 36389,
+  "feature_columns": [
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "hour_sin",
+    "hour_cos",
+    "number_of_vehicles",
+    "first_road_class",
+    "first_road_number",
+    "road_type",
+    "speed_limit",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "second_road_number",
+    "pedestrian_crossing",
+    "urban_or_rural_area",
+    "trunk_road_flag",
+    "light_conditions",
+    "has_motorcycle",
+    "has_pedal_cycle",
+    "has_van",
+    "has_car",
+    "has_hgv",
+    "has_bus_coach",
+    "has_towing",
+    "hist_acc_rate_500m",
+    "hist_severe_frac_500m",
+    "hist_fatal_rate_500m",
+    "dist_to_nearest_hist_acc_m",
+    "n_casualties",
+    "n_pedestrian_casualties",
+    "youngest_casualty_age",
+    "oldest_casualty_age",
+    "n_driver_cas",
+    "n_passenger_cas",
+    "n_child_cas",
+    "n_elderly_cas",
+    "n_motorcyclist_cas",
+    "n_cyclist_cas",
+    "n_female_cas",
+    "aadf_traffic_volume",
+    "aadf_distance_m",
+    "has_speed_camera",
+    "has_traffic_calming",
+    "has_traffic_signals",
+    "lane_count",
+    "has_median",
+    "temperature_2m_c",
+    "precipitation_mm",
+    "wind_speed_10m_kmh",
+    "weather_code",
+    "snowfall_cm",
+    "snow_depth_m"
+  ],
+  "categorical_columns": [
+    "first_road_class",
+    "road_type",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "pedestrian_crossing",
+    "urban_or_rural_area",
+    "light_conditions",
+    "weather_code"
+  ],
+  "best_iteration": 642,
+  "params": {
+    "n_estimators": 1000,
+    "seed": 42,
+    "max_depth": 8,
+    "learning_rate": 0.013271946861599085,
+    "subsample": 0.9861037562064225,
+    "colsample_bytree": 0.5491696451998596,
+    "colsample_bylevel": 0.698599868384736,
+    "min_child_weight": 16,
+    "gamma": 2.7211874201828894,
+    "reg_alpha": 0.005386816709227903,
+    "reg_lambda": 0.9008003904629283
+  },
+  "valid": {
+    "macro_f1": 0.7404372589069392,
+    "accuracy": 0.7404413651526816,
+    "balanced_accuracy": 0.7412289130898997
+  },
+  "test": {
+    "macro_f1": 0.7369253358607069,
+    "accuracy": 0.7369971816551371,
+    "balanced_accuracy": 0.7372085413069019
+  },
+  "valid_full": {
+    "macro_f1": 0.7404372589069392,
+    "accuracy": 0.7404413651526816,
+    "balanced_accuracy": 0.7412289130898997,
+    "report": {
+      "Slight": {
+        "precision": 0.7171817058096416,
+        "recall": 0.7674603174603175,
+        "f1-score": 0.7414696485623004,
+        "support": 3780.0
+      },
+      "Severe (Fatal+Serious)": {
+        "precision": 0.7655374766604428,
+        "recall": 0.7149975087194819,
+        "f1-score": 0.739404869251578,
+        "support": 4014.0
+      },
+      "accuracy": 0.7404413651526816,
+      "macro avg": {
+        "precision": 0.7413595912350421,
+        "recall": 0.7412289130898997,
+        "f1-score": 0.7404372589069392,
+        "support": 7794.0
+      },
+      "weighted avg": {
+        "precision": 0.74208548617853,
+        "recall": 0.7404413651526816,
+        "f1-score": 0.7404062633745611,
+        "support": 7794.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2901,
+        879
+      ],
+      [
+        1144,
+        2870
+      ]
+    ],
+    "pr_auc": {
+      "per_class": {
+        "Slight": 0.8008868821728327,
+        "Severe (Fatal+Serious)": 0.8255720514065723
+      },
+      "baseline": {
+        "Slight": 0.48498845265588914,
+        "Severe (Fatal+Serious)": 0.5150115473441108
+      },
+      "macro": 0.8132294667897024,
+      "macro_baseline": 0.5
+    }
+  },
+  "test_full": {
+    "macro_f1": 0.7369253358607069,
+    "accuracy": 0.7369971816551371,
+    "balanced_accuracy": 0.7372085413069019,
+    "report": {
+      "Slight": {
+        "precision": 0.7215807031049525,
+        "recall": 0.7439153439153439,
+        "f1-score": 0.7325778298814641,
+        "support": 3780.0
+      },
+      "Severe (Fatal+Serious)": {
+        "precision": 0.752366334100793,
+        "recall": 0.73050173869846,
+        "f1-score": 0.7412728418399496,
+        "support": 4026.0
+      },
+      "accuracy": 0.7369971816551371,
+      "macro avg": {
+        "precision": 0.7369735186028727,
+        "recall": 0.7372085413069019,
+        "f1-score": 0.7369253358607069,
+        "support": 7806.0
+      },
+      "weighted avg": {
+        "precision": 0.7374586111742907,
+        "recall": 0.7369971816551371,
+        "f1-score": 0.7370623441198528,
+        "support": 7806.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2812,
+        968
+      ],
+      [
+        1085,
+        2941
+      ]
+    ],
+    "pr_auc": {
+      "per_class": {
+        "Slight": 0.7938060394546891,
+        "Severe (Fatal+Serious)": 0.8215934321089706
+      },
+      "baseline": {
+        "Slight": 0.48424289008455035,
+        "Severe (Fatal+Serious)": 0.5157571099154497
+      },
+      "macro": 0.8076997357818299,
+      "macro_baseline": 0.5
+    }
+  }
+}

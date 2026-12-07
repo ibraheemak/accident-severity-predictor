@@ -1,0 +1,25 @@
+{
+  "source_subset": [
+    "aadf",
+    "osm",
+    "meteo"
+  ],
+  "data_variant": "normalized",
+  "binary": true,
+  "cv_macro_f1": 0.6996719750870598,
+  "n_trials": 60,
+  "n_splits": 4,
+  "sample_frac": 1.0,
+  "params": {
+    "max_depth": 8,
+    "learning_rate": 0.013271946861599085,
+    "subsample": 0.9861037562064225,
+    "colsample_bytree": 0.5491696451998596,
+    "colsample_bylevel": 0.698599868384736,
+    "min_child_weight": 16,
+    "gamma": 2.7211874201828894,
+    "reg_alpha": 0.005386816709227903,
+    "reg_lambda": 0.9008003904629283
+  },
+  "note": "Original 62k-era tune (2026-07-16). Won its third head-to-head on 2026-07-19 on the 1400/2800-cap + 7-casualty-feature config: valid 0.7397 vs 0.7388 for a fresh 60-trial tune on that exact config. These params keep winning across dataset configs; treat as canonical."
+}

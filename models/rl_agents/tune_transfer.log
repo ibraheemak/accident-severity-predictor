@@ -1,0 +1,51 @@
+######## lambda = 0.1 ########
+Loading data...
+3 configurations x 3 seeds x 12000 episodes (lambda=0.1)
+  tuned      lr=0.0094 eps=0.185 bins=5 sw=0.444
+  default    lr=0.1000 eps=0.150 bins=3 sw=0.050
+  mask-only  lr=0.0094 eps=0.185 bins=1 sw=0.444
+tuned     :  33%|███▎      | 1/3 [02:41<05:23, 161.99s/it]    tuned      seed 43  acc 0.6540  F1 0.6482  0.73s  sets 14
+tuned     :  67%|██████▋   | 2/3 [05:08<02:32, 152.63s/it]    tuned      seed 44  acc 0.6224  F1 0.6198  0.28s  sets 10
+default   :  33%|███▎      | 1/3 [02:48<05:36, 168.08s/it]    default    seed 43  acc 0.6160  F1 0.6145  0.37s  sets 18
+default   :  67%|██████▋   | 2/3 [05:25<02:42, 162.01s/it]    default    seed 44  acc 0.6648  F1 0.6584  1.81s  sets 17
+mask-only :  33%|███▎      | 1/3 [02:35<05:11, 155.79s/it]    mask-only  seed 43  acc 0.6164  F1 0.6111  0.22s  sets 1
+mask-only :  67%|██████▋   | 2/3 [04:58<02:28, 148.22s/it]    mask-only  seed 44  acc 0.6236  F1 0.6234  0.11s  sets 1
+mask-only : 100%|██████████| 3/3 [07:15<00:00, 143.19s/it]                                                          
+================================================================================================
+FINAL MODELS  (3 seeds x 12000 episodes, lambda=0.1)
+================================================================================================
+   config        accuracy        macro_f1 bundles seconds distinct_sets
+    tuned 0.6417 ± 0.0169 0.6373 ± 0.0153    5.45    0.57           9.7
+  default 0.6520 ± 0.0316 0.6467 ± 0.0282    6.05    1.04          20.0
+mask-only 0.6187 ± 0.0043 0.6165 ± 0.0063    4.33    0.18           1.0
+tuned - default = -0.0103   (pooled seed std 0.0359)
+  -> INSIDE NOISE: tuning did not measurably help. Report the agent as insensitive to these hyperparameters.
+tuned - mask-only = +0.0231   (pooled seed std 0.0175)
+  -> INSIDE NOISE: cannot claim adaptivity helps from this run.
+Saved to models/rl_agents/final_lam0.1/  (best single run: default, acc 0.6752)
+######## lambda = 1.0 ########
+Loading data...
+3 configurations x 3 seeds x 12000 episodes (lambda=1.0)
+  tuned      lr=0.0094 eps=0.185 bins=5 sw=0.444
+  default    lr=0.1000 eps=0.150 bins=3 sw=0.050
+  mask-only  lr=0.0094 eps=0.185 bins=1 sw=0.444
+tuned     :  33%|███▎      | 1/3 [01:18<02:36, 78.08s/it]    tuned      seed 43  acc 0.6248  F1 0.6244  0.11s  sets 7
+tuned     :  67%|██████▋   | 2/3 [02:28<01:13, 73.86s/it]    tuned      seed 44  acc 0.6268  F1 0.6260  0.09s  sets 7
+default   :  33%|███▎      | 1/3 [01:57<03:54, 117.33s/it]    default    seed 43  acc 0.5892  F1 0.5825  0.12s  sets 10
+default   :  67%|██████▋   | 2/3 [03:39<01:48, 108.42s/it]    default    seed 44  acc 0.6200  F1 0.6187  0.12s  sets 10
+mask-only :  33%|███▎      | 1/3 [00:59<01:58, 59.49s/it]    mask-only  seed 43  acc 0.6064  F1 0.6061  0.06s  sets 1
+mask-only :  67%|██████▋   | 2/3 [01:56<00:58, 58.14s/it]    mask-only  seed 44  acc 0.5892  F1 0.5891  0.01s  sets 1
+mask-only : 100%|██████████| 3/3 [02:54<00:00, 58.05s/it]                                                         
+================================================================================================
+FINAL MODELS  (3 seeds x 12000 episodes, lambda=1.0)
+================================================================================================
+   config        accuracy        macro_f1 bundles seconds distinct_sets
+    tuned 0.6247 ± 0.0022 0.6240 ± 0.0022    3.14    0.09           6.7
+  default 0.6027 ± 0.0158 0.5970 ± 0.0191    4.16    0.14           9.3
+mask-only 0.5916 ± 0.0138 0.5913 ± 0.0139    1.67    0.03           1.0
+tuned - default = +0.0220   (pooled seed std 0.0159)
+  -> INSIDE NOISE: tuning did not measurably help. Report the agent as insensitive to these hyperparameters.
+tuned - mask-only = +0.0331   (pooled seed std 0.0139)
+  -> adaptivity (p_t in the state) is a real effect.
+Saved to models/rl_agents/final_lam1.0/  (best single run: tuned, acc 0.6268)
+######## DONE ########

@@ -1,0 +1,69 @@
+Loading data...
+
+40 trials x 2 seeds x 5000 episodes (lambda=0.01 fixed, beta=1, gamma=1)
+
+trial   1/40  score 0.6682 (+/-0.0067)  acc 0.7140  F1 0.7078  4.58s  bundles 7.29  |  lr 0.0626  eps 0.292  bins  8  sw 0.545   [best so far 0.6682]
+trial   2/40  score 0.6572 (+/-0.0120)  acc 0.7003  F1 0.6959  4.31s  bundles 7.81  |  lr 0.0352  eps 0.265  bins  6  sw 0.892   [best so far 0.6682]
+trial   3/40  score 0.6574 (+/-0.0136)  acc 0.7067  F1 0.6986  4.92s  bundles 8.08  |  lr 0.4230  eps 0.166  bins 10  sw 0.529   [best so far 0.6682]
+trial   4/40  score 0.6639 (+/-0.0021)  acc 0.7167  F1 0.7132  5.27s  bundles 7.66  |  lr 0.0684  eps 0.372  bins  2  sw 0.087   [best so far 0.6682]
+trial   5/40  score 0.6604 (+/-0.0023)  acc 0.7007  F1 0.6944  4.03s  bundles 7.07  |  lr 0.0055  eps 0.336  bins 10  sw 0.870   [best so far 0.6682]
+trial   6/40  score 0.6457 (+/-0.0058)  acc 0.6903  F1 0.6869  4.47s  bundles 7.03  |  lr 0.4531  eps 0.324  bins  7  sw 0.781   [best so far 0.6682]
+trial   7/40  score 0.6668 (+/-0.0019)  acc 0.7110  F1 0.7073  4.42s  bundles 7.78  |  lr 0.0086  eps 0.263  bins  3  sw 0.945   [best so far 0.6682]
+trial   8/40  score 0.6668 (+/-0.0075)  acc 0.7170  F1 0.7119  5.02s  bundles 8.28  |  lr 0.0553  eps 0.178  bins  4  sw 0.774   [best so far 0.6682]
+trial   9/40  score 0.6642 (+/-0.0048)  acc 0.7217  F1 0.7198  5.75s  bundles 8.48  |  lr 0.0409  eps 0.236  bins  2  sw 0.618   [best so far 0.6682]
+trial  10/40  score 0.6573 (+/-0.0004)  acc 0.7043  F1 0.7001  4.70s  bundles 7.85  |  lr 0.0838  eps 0.254  bins 12  sw 0.682   [best so far 0.6682]
+trial  11/40  score 0.6566 (+/-0.0114)  acc 0.7073  F1 0.7007  5.07s  bundles 8.35  |  lr 0.1705  eps 0.041  bins  7  sw 0.319   [best so far 0.6682]
+trial  12/40  score 0.6791 (+/-0.0086)  acc 0.7263  F1 0.7233  4.72s  bundles 8.03  |  lr 0.0094  eps 0.185  bins  5  sw 0.444   [best so far 0.6791]
+trial  13/40  score 0.6611 (+/-0.0083)  acc 0.7090  F1 0.7052  4.79s  bundles 8.23  |  lr 0.0142  eps 0.088  bins  5  sw 0.414   [best so far 0.6791]
+trial  14/40  score 0.6573 (+/-0.0020)  acc 0.7063  F1 0.7013  4.90s  bundles 8.59  |  lr 0.0202  eps 0.152  bins  8  sw 0.293   [best so far 0.6791]
+trial  15/40  score 0.6565 (+/-0.0060)  acc 0.7070  F1 0.7032  5.05s  bundles 8.31  |  lr 0.1567  eps 0.216  bins  9  sw 0.444   [best so far 0.6791]
+trial  16/40  score 0.6520 (+/-0.0029)  acc 0.6990  F1 0.6937  4.70s  bundles 7.79  |  lr 0.0194  eps 0.092  bins  6  sw 0.135   [best so far 0.6791]
+trial  17/40  score 0.6551 (+/-0.0059)  acc 0.6993  F1 0.6925  4.43s  bundles 7.27  |  lr 0.1496  eps 0.305  bins 12  sw 0.245   [best so far 0.6791]
+trial  18/40  score 0.6731 (+/-0.0039)  acc 0.7137  F1 0.7091  4.05s  bundles 7.15  |  lr 0.0055  eps 0.396  bins  4  sw 0.533   [best so far 0.6791]
+trial  19/40  score 0.6598 (+/-0.0034)  acc 0.7010  F1 0.6967  4.12s  bundles 6.82  |  lr 0.0055  eps 0.394  bins  4  sw 0.004   [best so far 0.6791]
+trial  20/40  score 0.6521 (+/-0.0142)  acc 0.6937  F1 0.6894  4.15s  bundles 7.55  |  lr 0.0098  eps 0.025  bins  4  sw 0.414   [best so far 0.6791]
+trial  21/40  score 0.6521 (+/-0.0007)  acc 0.6997  F1 0.6938  4.75s  bundles 8.08  |  lr 0.0095  eps 0.118  bins  5  sw 0.682   [best so far 0.6791]
+trial  22/40  score 0.6623 (+/-0.0123)  acc 0.7030  F1 0.6992  4.07s  bundles 7.25  |  lr 0.0253  eps 0.356  bins  6  sw 0.540   [best so far 0.6791]
+trial  23/40  score 0.6637 (+/-0.0075)  acc 0.7073  F1 0.7008  4.36s  bundles 6.83  |  lr 0.0050  eps 0.203  bins  3  sw 0.548   [best so far 0.6791]
+trial  24/40  score 0.6529 (+/-0.0051)  acc 0.6973  F1 0.6927  4.44s  bundles 7.38  |  lr 0.0132  eps 0.300  bins  8  sw 0.487   [best so far 0.6791]
+trial  25/40  score 0.6623 (+/-0.0134)  acc 0.7077  F1 0.7035  4.53s  bundles 7.51  |  lr 0.0079  eps 0.293  bins  5  sw 0.361   [best so far 0.6791]
+trial  26/40  score 0.6543 (+/-0.0015)  acc 0.6993  F1 0.6957  4.50s  bundles 7.12  |  lr 0.2696  eps 0.387  bins  8  sw 0.641   [best so far 0.6791]
+trial  27/40  score 0.6737 (+/-0.0177)  acc 0.7227  F1 0.7181  4.89s  bundles 8.04  |  lr 0.1106  eps 0.351  bins  3  sw 0.190   [best so far 0.6791]
+trial  28/40  score 0.6732 (+/-0.0007)  acc 0.7253  F1 0.7217  5.21s  bundles 8.20  |  lr 0.0982  eps 0.346  bins  3  sw 0.233   [best so far 0.6791]
+trial  29/40  score 0.6537 (+/-0.0073)  acc 0.7073  F1 0.7027  5.36s  bundles 8.07  |  lr 0.0901  eps 0.347  bins  3  sw 0.206   [best so far 0.6791]
+trial  30/40  score 0.6545 (+/-0.0090)  acc 0.7087  F1 0.7044  5.41s  bundles 7.83  |  lr 0.2290  eps 0.324  bins  2  sw 0.112   [best so far 0.6791]
+trial  31/40  score 0.6602 (+/-0.0036)  acc 0.7060  F1 0.7006  4.58s  bundles 8.40  |  lr 0.0891  eps 0.140  bins  3  sw 0.196   [best so far 0.6791]
+trial  32/40  score 0.6674 (+/-0.0037)  acc 0.7110  F1 0.7072  4.36s  bundles 7.41  |  lr 0.1151  eps 0.364  bins  4  sw 0.349   [best so far 0.6791]
+trial  33/40  score 0.6593 (+/-0.0085)  acc 0.7010  F1 0.6970  4.17s  bundles 6.33  |  lr 0.0424  eps 0.397  bins  5  sw 0.009   [best so far 0.6791]
+trial  34/40  score 0.6498 (+/-0.0151)  acc 0.6940  F1 0.6911  4.42s  bundles 7.30  |  lr 0.2916  eps 0.365  bins  3  sw 0.250   [best so far 0.6791]
+trial  35/40  score 0.6742 (+/-0.0061)  acc 0.7207  F1 0.7157  4.65s  bundles 7.57  |  lr 0.0302  eps 0.326  bins  4  sw 0.143   [best so far 0.6791]
+trial  36/40  score 0.6547 (+/-0.0065)  acc 0.6963  F1 0.6924  4.17s  bundles 6.86  |  lr 0.0287  eps 0.275  bins  2  sw 0.154   [best so far 0.6791]
+trial  37/40  score 0.6522 (+/-0.0056)  acc 0.6950  F1 0.6908  4.28s  bundles 7.41  |  lr 0.0573  eps 0.327  bins  6  sw 0.064   [best so far 0.6791]
+trial  38/40  score 0.6621 (+/-0.0048)  acc 0.7107  F1 0.7068  4.86s  bundles 7.48  |  lr 0.1300  eps 0.279  bins  5  sw 0.182   [best so far 0.6791]
+trial  39/40  score 0.6635 (+/-0.0081)  acc 0.7143  F1 0.7089  5.09s  bundles 7.62  |  lr 0.0676  eps 0.312  bins  3  sw 0.073   [best so far 0.6791]
+trial  40/40  score 0.6619 (+/-0.0095)  acc 0.7033  F1 0.6980  4.14s  bundles 6.96  |  lr 0.0321  eps 0.344  bins  2  sw 0.256   [best so far 0.6791]
+
+====================================================================================
+BEST TRIAL
+====================================================================================
+  lr            0.0094
+  epsilon       0.1852
+  conf_bins     5
+  step_weight   0.4437
+
+  score (acc - lambda*s) 0.6791  (+/- 0.0086 across seeds)
+  accuracy               0.7263   <- optimised
+  macro F1               0.7233   <- reported
+  acquisition time       4.72 s (8.03 bundles)
+
+  all trials: best 0.6791  median 0.6600  worst 0.6457
+  spread across trials: 0.0335
+  best trial's own seed noise: 0.0086
+
+  parameter importance (share of objective variance explained):
+    lr            0.516
+    conf_bins     0.261
+    epsilon       0.120
+    step_weight   0.104
+
+Saved to models/rl_agents/optuna/

@@ -1,0 +1,17 @@
+{
+  "subset": [
+    "aadf",
+    "osm",
+    "meteo"
+  ],
+  "data_variant": "normalized",
+  "binary": true,
+  "weights": {
+    "Slight": 1.0187523918867203,
+    "Severe (Fatal+Serious)": 0.9812476081132796
+  },
+  "valid_macro_f1": 0.7409057484444674,
+  "test_macro_f1": 0.7376269498733783,
+  "test_accuracy": 0.7376377145785293,
+  "test_balanced_accuracy": 0.7381689652181456
+}

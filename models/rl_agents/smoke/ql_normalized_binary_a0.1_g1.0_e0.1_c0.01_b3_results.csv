@@ -1,0 +1,201 @@
+is_correct,n_steps,acquired_bundles,final_confidence,y_pred,y_true
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7142499685287476,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7664943337440491,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8434925675392151,0,0
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.931474506855011,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5131504535675049,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6154079437255859,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5128026008605957,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm']",0.688124418258667,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5367276668548584,0,0
+True,6,"['casualties', 'road_environment', 'vehicles', 'crash_history', 'junction', 'aadf']",0.8198490142822266,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.722111701965332,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7698256373405457,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9344775676727295,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6705116629600525,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6235516667366028,0,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5801572203636169,0,1
+True,5,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history']",0.8923629522323608,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6920294761657715,1,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6182119250297546,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7485966682434082,1,1
+True,6,"['casualties', 'road_environment', 'vehicles', 'crash_history', 'junction', 'aadf']",0.8049490451812744,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6908148527145386,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5748218297958374,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7086257338523865,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5862207412719727,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7099766135215759,1,0
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9009854793548584,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7424113154411316,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5832863450050354,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7623305320739746,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5228163599967957,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class']",0.8742598295211792,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7948570847511292,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.517139196395874,1,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.542985200881958,1,0
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7333296537399292,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8438915610313416,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5548802018165588,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.635631799697876,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5798642039299011,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.719460129737854,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8255613446235657,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6513866186141968,0,0
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9043850302696228,1,1
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8541274666786194,1,1
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8486185669898987,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6436107754707336,1,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.568264901638031,0,0
+True,8,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'aadf']",0.6956398487091064,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8263999223709106,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.535418689250946,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf', 'road_class', 'osm', 'meteo']",0.7251659631729126,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7307893633842468,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6038380861282349,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5280786752700806,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7856310606002808,1,1
+True,8,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'aadf']",0.6853271126747131,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5215787887573242,0,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5937303900718689,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.829431414604187,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'aadf', 'casualty_demographics']",0.6351051330566406,1,1
+True,6,"['casualties', 'road_environment', 'vehicles', 'crash_history', 'junction', 'aadf']",0.8201301693916321,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6389651298522949,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5407814383506775,0,1
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7044838666915894,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'aadf', 'casualty_demographics']",0.6300057172775269,1,0
+False,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8555196523666382,1,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5629764795303345,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8179041147232056,0,0
+False,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.6375231146812439,0,1
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8467063903808594,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.797046422958374,0,0
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.683978796005249,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7346434593200684,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8040038347244263,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7267871499061584,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.808793842792511,0,0
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6694185137748718,0,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7236251831054688,0,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5310564041137695,1,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6447681784629822,1,0
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf', 'road_class', 'osm', 'meteo']",0.6998574137687683,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5418590903282166,1,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf', 'road_class', 'osm', 'meteo']",0.6557319760322571,0,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf', 'road_class', 'osm', 'meteo']",0.7172989845275879,1,1
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.8116461634635925,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7975961565971375,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5422092080116272,0,1
+False,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'aadf', 'casualty_demographics']",0.5005917549133301,1,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6641303300857544,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7885648012161255,0,0
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7742117643356323,1,0
+True,8,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf', 'road_class', 'osm']",0.6252312660217285,0,0
+False,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7630516290664673,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8334733843803406,0,0
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6415785551071167,0,1
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8557071685791016,0,0
+True,8,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf', 'road_class', 'osm']",0.6023087501525879,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6920116543769836,1,0
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7585576772689819,1,1
+True,10,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.6993614435195923,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9302736520767212,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9595128297805786,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6931254863739014,0,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8505785465240479,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6681536436080933,0,0
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7694188356399536,0,1
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf', 'road_class', 'osm', 'meteo']",0.7408455610275269,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.693381130695343,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5943037271499634,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9240967035293579,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7289034128189087,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6834248900413513,1,1
+False,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8386906981468201,1,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.841949999332428,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7695308327674866,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7932438254356384,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7272545695304871,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7153672575950623,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8250634074211121,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6714122295379639,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6527919173240662,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5441155433654785,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7337925434112549,0,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8713818192481995,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9019216299057007,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7761976718902588,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class']",0.848770022392273,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.8800981640815735,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9015348553657532,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6669533252716064,1,1
+False,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7016903162002563,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7983645796775818,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm']",0.6797559261322021,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7589674592018127,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7835913896560669,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7801322937011719,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5765103101730347,1,0
+False,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9211874008178711,1,0
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7520014047622681,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7973260879516602,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5196038484573364,0,1
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6967034339904785,0,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7236379384994507,1,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6505221128463745,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7609644532203674,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8141765594482422,0,0
+True,6,"['casualties', 'road_environment', 'vehicles', 'crash_history', 'junction', 'aadf']",0.7453122735023499,1,1
+False,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5171296000480652,0,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5528949499130249,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7056897282600403,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5870662331581116,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9413041472434998,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6978524327278137,1,1
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.891167402267456,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7462586164474487,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5932245254516602,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7055268287658691,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6935800313949585,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm']",0.7019185423851013,1,1
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8685621619224548,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7478362917900085,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7901537418365479,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7458608746528625,1,1
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.5592894554138184,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6175792813301086,1,1
+False,9,"['casualties', 'road_environment', 'vehicles', 'crash_history', 'junction', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5844921469688416,1,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.691637396812439,0,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8565225601196289,0,0
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6074719429016113,1,1
+True,10,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.6378790736198425,0,0
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.8780936598777771,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7718783617019653,1,0
+True,8,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'aadf']",0.6714392900466919,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6919084787368774,0,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8554494976997375,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7133098840713501,0,1
+True,10,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'osm', 'meteo', 'casualty_demographics', 'road_class', 'aadf']",0.7133128643035889,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7498196363449097,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6677034497261047,1,0
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7191630601882935,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7809338569641113,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8155514001846313,0,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8886480927467346,1,1
+False,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7349393367767334,1,0
+True,4,"['casualties', 'road_environment', 'vehicles', 'crash_history']",0.9300045967102051,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.6218008995056152,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7173640131950378,1,1
+True,8,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'aadf']",0.7217342853546143,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.6744533777236938,0,0
+False,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7608211040496826,0,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7309060096740723,1,1
+True,9,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'osm', 'meteo', 'casualty_demographics', 'aadf']",0.5890454053878784,0,0
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.8610079288482666,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7499843835830688,0,0
+True,6,"['casualties', 'road_environment', 'junction', 'vehicles', 'crash_history', 'aadf']",0.7978104948997498,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.7685715556144714,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.6743643283843994,1,1
+True,6,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles', 'aadf']",0.8106909394264221,1,1
+True,5,"['casualties', 'road_environment', 'junction', 'crash_history', 'vehicles']",0.875316321849823,1,1

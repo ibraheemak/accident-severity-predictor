@@ -1,0 +1,4 @@
+config,accuracy,macro_f1,bundles,seconds,distinct_sets
+tuned,0.6247 ± 0.0022,0.6240 ± 0.0022,3.14,0.09,6.7
+default,0.6027 ± 0.0158,0.5970 ± 0.0191,4.16,0.14,9.3
+mask-only,0.5916 ± 0.0138,0.5913 ± 0.0139,1.67,0.03,1.0

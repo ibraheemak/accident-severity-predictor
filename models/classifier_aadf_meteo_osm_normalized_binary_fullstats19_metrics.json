@@ -1,0 +1,220 @@
+{
+  "experiment": "full-STATS19 upper bound (NOT a deployment model -- uses post-collision/forensic fields no 999 dispatcher has; police_attended is leakage-adjacent). See CODE/experiments/leakage_audit/full_stats19_upper_bound.py.",
+  "data_variant": "normalized",
+  "binary": true,
+  "n_features": 83,
+  "feature_columns": [
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "hour_sin",
+    "hour_cos",
+    "number_of_vehicles",
+    "first_road_class",
+    "first_road_number",
+    "road_type",
+    "speed_limit",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "second_road_number",
+    "pedestrian_crossing",
+    "urban_or_rural_area",
+    "trunk_road_flag",
+    "light_conditions",
+    "has_motorcycle",
+    "has_pedal_cycle",
+    "has_van",
+    "has_car",
+    "has_hgv",
+    "has_bus_coach",
+    "has_towing",
+    "hist_acc_rate_500m",
+    "hist_severe_frac_500m",
+    "hist_fatal_rate_500m",
+    "dist_to_nearest_hist_acc_m",
+    "n_casualties",
+    "n_pedestrian_casualties",
+    "youngest_casualty_age",
+    "oldest_casualty_age",
+    "n_driver_cas",
+    "n_passenger_cas",
+    "n_child_cas",
+    "n_elderly_cas",
+    "n_motorcyclist_cas",
+    "n_cyclist_cas",
+    "n_female_cas",
+    "aadf_traffic_volume",
+    "aadf_distance_m",
+    "has_speed_camera",
+    "has_traffic_calming",
+    "has_traffic_signals",
+    "lane_count",
+    "has_median",
+    "temperature_2m_c",
+    "precipitation_mm",
+    "wind_speed_10m_kmh",
+    "weather_code",
+    "snowfall_cm",
+    "snow_depth_m",
+    "police_force",
+    "local_authority_district",
+    "road_surface_conditions",
+    "special_conditions_at_site",
+    "carriageway_hazards",
+    "police_attended",
+    "any_skidding",
+    "any_hit_object_in",
+    "any_left_carriageway",
+    "any_hit_object_off",
+    "n_front_impact",
+    "n_back_impact",
+    "dominant_manoeuvre",
+    "dominant_junction_location",
+    "any_restricted_lane",
+    "any_work_journey",
+    "youngest_driver_age",
+    "oldest_driver_age",
+    "n_male_drivers",
+    "max_engine_cc",
+    "max_vehicle_age",
+    "mean_driver_imd",
+    "dominant_propulsion",
+    "min_driver_distance_band",
+    "any_car_passenger",
+    "any_bus_passenger",
+    "any_road_worker",
+    "mean_casualty_imd",
+    "dominant_casualty_distance_band",
+    "dominant_ped_location",
+    "dominant_ped_movement"
+  ],
+  "categorical_columns": [
+    "first_road_class",
+    "road_type",
+    "junction_detail",
+    "junction_control",
+    "second_road_class",
+    "pedestrian_crossing",
+    "urban_or_rural_area",
+    "light_conditions",
+    "weather_code",
+    "police_force",
+    "local_authority_district",
+    "road_surface_conditions",
+    "dominant_manoeuvre",
+    "dominant_junction_location",
+    "dominant_propulsion",
+    "min_driver_distance_band",
+    "dominant_casualty_distance_band",
+    "dominant_ped_location",
+    "dominant_ped_movement"
+  ],
+  "best_iteration": 911,
+  "params": {
+    "n_estimators": 3000,
+    "seed": 42,
+    "max_depth": 8,
+    "learning_rate": 0.013271946861599085,
+    "subsample": 0.9861037562064225,
+    "colsample_bytree": 0.5491696451998596,
+    "colsample_bylevel": 0.698599868384736,
+    "min_child_weight": 16,
+    "gamma": 2.7211874201828894,
+    "reg_alpha": 0.005386816709227903,
+    "reg_lambda": 0.9008003904629283
+  },
+  "valid": {
+    "macro_f1": 0.7588716698004727,
+    "accuracy": 0.7589171157300487,
+    "balanced_accuracy": 0.7591892661399389
+  },
+  "test": {
+    "macro_f1": 0.7623728091550219,
+    "accuracy": 0.7626184985908275,
+    "balanced_accuracy": 0.7623623037557463
+  },
+  "valid_full": {
+    "macro_f1": 0.7588716698004727,
+    "accuracy": 0.7589171157300487,
+    "balanced_accuracy": 0.7591892661399389,
+    "report": {
+      "Slight": {
+        "precision": 0.7432812899923215,
+        "recall": 0.7682539682539683,
+        "f1-score": 0.7555613373227527,
+        "support": 3780.0
+      },
+      "Severe": {
+        "precision": 0.7746333933624904,
+        "recall": 0.7501245640259093,
+        "f1-score": 0.7621820022781927,
+        "support": 4014.0
+      },
+      "accuracy": 0.7589171157300487,
+      "macro avg": {
+        "precision": 0.7589573416774059,
+        "recall": 0.7591892661399389,
+        "f1-score": 0.7588716698004727,
+        "support": 7794.0
+      },
+      "weighted avg": {
+        "precision": 0.7594279852614847,
+        "recall": 0.7589171157300487,
+        "f1-score": 0.7589710562259007,
+        "support": 7794.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2904,
+        876
+      ],
+      [
+        1003,
+        3011
+      ]
+    ]
+  },
+  "test_full": {
+    "macro_f1": 0.7623728091550219,
+    "accuracy": 0.7626184985908275,
+    "balanced_accuracy": 0.7623623037557463,
+    "report": {
+      "Slight": {
+        "precision": 0.7552317880794702,
+        "recall": 0.7542328042328043,
+        "f1-score": 0.7547319655857049,
+        "support": 3780.0
+      },
+      "Severe": {
+        "precision": 0.7695360952617216,
+        "recall": 0.7704918032786885,
+        "f1-score": 0.7700136527243391,
+        "support": 4026.0
+      },
+      "accuracy": 0.7626184985908275,
+      "macro avg": {
+        "precision": 0.762383941670596,
+        "recall": 0.7623623037557463,
+        "f1-score": 0.7623728091550219,
+        "support": 7806.0
+      },
+      "weighted avg": {
+        "precision": 0.7626093362111311,
+        "recall": 0.7626184985908275,
+        "f1-score": 0.762613604378959,
+        "support": 7806.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2851,
+        929
+      ],
+      [
+        924,
+        3102
+      ]
+    ]
+  }
+}
