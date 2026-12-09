@@ -1,6 +1,21 @@
+# Core: data pipeline outputs -> models -> RL agent
 xgboost==2.1.4
 scikit-learn==1.6.1
 pandas==2.3.3
 numpy==2.0.2
+scipy==1.13.1
+
+# Hyperparameter search (classifier and agent)
 optuna==4.9.0
-flask
+
+# Figures and progress reporting
+matplotlib==3.9.4
+tqdm==4.68.3
+
+# Interactive dispatch simulator (CODE/simulator/app.py)
+flask==3.1.3
+
+# Model-family comparison experiment only
+# (CODE/experiments/compare_model_families.py)
+lightgbm==4.6.0
+catboost==1.2.10
